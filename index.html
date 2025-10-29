@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallup Redesign</title>
+    <style>
+      /* --- ИСПРАВЛЕННЫЕ И НОВЫЕ СТИЛИ НАЧАЛО --- */
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+      }
+
+      header {
+        width: 100%;
+      }
+
+      .pod-hed-full {
+        width: 100%;
+        border-bottom: 1px solid black;
+        border-top: 1px solid black;
+        box-sizing: border-box;
+      }
+
+      /* ГЛАВНЫЕ КОНТЕЙНЕРЫ (70% ширины и центрирование) */
+      .header-top-wrapper,
+      .content-wrapper,
+      .tramp,
+      .money,
+      .stat-wrapper,
+      .zag-wrapper,
+      .zag2-wrapper,
+      .more-wrapper {
+        width: 70%;
+        margin: 0 auto;
+      }
+
+      .stat-wrapper {
+        margin-top: 40px;
+        margin-bottom: 40px;
+      }
+      .stat-wrapper h1 {
+        margin-bottom: 5px;
+        font-size: 30px;
+      }
+      .stat-wrapper h5 {
+        margin-top: 0;
+        margin-bottom: 25px;
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 20px;
+      }
+
+      .stats-item {
+        text-align: center;
+      }
+
+      .header-top-wrapper {
+        display: flex;
+        justify-content: flex-end;
+        gap: 5px;
+      }
+
+      .content-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .tramp {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 30px;
+      }
+
+      .money {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr) 1fr;
+        gap: 20px;
+        margin-top: 40px;
+        font-size: 10px;
+      }
+
+      .header-top-wrapper h6 {
+        margin: 0;
+      }
+
+      .left {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+      .right {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+
+      .tramp img,
+      .money img,
+      .stats-item img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .stats-item img {
+        width: 170px;
+        margin: 0 auto 10px auto;
+      }
+
+      span {
+        color: green;
+      }
+
+      .text {
+        grid-column: 4;
+        font-size: 20px;
+      }
+      .text h6 {
+        border-left: 1px solid green;
+        padding-left: 10px;
+        margin-bottom: 15px;
+      }
+
+      .text p {
+        border-left: none;
+      }
+
+      /* НОВЫЕ СТИЛИ */
+      .zag-wrapper {
+        margin-top: 50px;
+        text-align: center;
+      }
+      .zag h2 {
+        font-size: 30px;
+        margin-top: 0;
+        margin-bottom: 10px;
+      }
+      .zag h5 {
+        font-size: 16px;
+        margin-bottom: 20px;
+      }
+
+      button {
+        background-color: green;
+        border: none;
+        padding: 10px 20px;
+        color: white;
+        cursor: pointer;
+      }
+
+      .zag2-wrapper {
+        display: flex;
+        justify-content: space-between; /* Используем space-between для разделения левой и правой части */
+        align-items: center;
+        margin-top: 70px;
+        gap: 20px;
+      }
+
+      .lef h2 {
+        font-size: 30px;
+        margin-top: 0;
+      }
+      .lef h5 {
+        font-size: 20px;
+      }
+      .rig img {
+        width: 380px;
+        height: auto;
+      }
+      .rig {
+        display: flex;
+        /* Убеждаемся, что .rig занимает только необходимую ширину */
+      }
+      .text2 {
+        display: flex;
+        flex-direction: column;
+        margin-left: 10px;
+        justify-content: flex-end;
+        padding-bottom: 5px;
+      }
+
+      .more-wrapper h2 {
+        margin-top: 50px;
+        margin-bottom: 20px;
+      }
+      .kod-box {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+      .kod-box img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .kod h4,
+      .kod2 h4,
+      .kod3 h4,
+      .kod4 h4 {
+        margin-top: 5px;
+      }
+      /* --- ИСПРАВЛЕННЫЕ И НОВЫЕ СТИЛИ КОНЕЦ --- */
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="header-top-wrapper">
+          <h6>ABOUT US</h6>
+          <h6>|</h6>
+          <h6>CAREERS</h6>
+          <h6>|</h6>
+          <h6>CONTACT US</h6>
+          <h6>|</h6>
+          <h6>SUBSCRIBE</h6>
+        </div>
+
+        <div class="pod-hed-full">
+          <div class="content-wrapper">
+            <div class="left">
+              <h2>GALLUP</h2>
+              <p>Wokrplace Advertise</p>
+              <p>clifton strengths</p>
+              <p>Reasearch & Polling</p>
+              <p>Courses & Events</p>
+              <p>News &insights</p>
+            </div>
+
+            <div class="right">
+              <p>Shop</p>
+              <p>Sign in</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="tramp">
+        <div class="box1">
+          <img src="47c6bc93-8127-42c8-a9cb-6cbc49fbb720.webp" alt="" />
+          <h6><span>WORKPLACE</span></h6>
+          <h2>
+            Anemic Employee Engagement Points to <br />Leadership Challenges
+          </h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis,
+            doloribus?
+          </p>
+        </div>
+        <div class="box2">
+          <img src="971cee84-0588-4bc5-960f-e7a0559a3326.webp" alt="" />
+          <h6><span>WORLD</span></h6>
+          <h2>Tracking the World's Emotional Health</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis,
+            doloribus?Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Deserunt, ab.
+          </p>
+        </div>
+        <div class="box3">
+          <img src="682d8bc3-c99a-4073-b847-01ad0ef358f3.webp" alt="" />
+          <h6><span>POLITICS</span></h6>
+          <h2>Congress' Job Rating Sinks to 15%; Trump's Steady at 41%</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis,
+            doloribus?Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Deserunt, Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Veniam, iure.
+          </p>
+        </div>
+      </div>
+
+      <div class="money">
+        <div class="lex">
+          <img src="1465464d-d7ec-4c1c-8228-4164fd1366bf.webp" alt="" />
+          <h6><span>WORLD</span></h6>
+          <h2>Russian Economic Outlook Dims After Post-Invasion High</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid
+            itaque modi enim neque eum veritatis officia! Porro enim debitis
+            vitae.
+          </p>
+        </div>
+        <div class="lex2">
+          <img src="1770e977-286b-48cc-839f-2343fcc397fc.webp" alt="" />
+          <h6><span>POLITICS</span></h6>
+          <h2>Trust in Media at New Low of 28% in U.S.</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid
+            itaque modi enim neque eum veritatis officia! Porro enim debitis
+            vitae.
+          </p>
+        </div>
+        <div class="lex3">
+          <img src="1770e977-286b-48cc-839f-2343fcc397fc.webp" alt="" />
+          <h6><span>POLITICS</span></h6>
+          <h2>Neither Party Dominates in Favorability or Trust</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid
+            itaque modi enim neque eum veritatis officia! Porro enim debitis
+            vitae.
+          </p>
+        </div>
+
+        <div class="text">
+          <h2>Trending insights</h2>
+          <h6>U.S. Holiday Shoppers Plan to Spend Briskly</h6>
+          <h6>Obesity Rate Declining in U.S.</h6>
+          <h6>Russians' Approval of China Firms as Global Order Shifts</h6>
+          <h6>Americans See Need for Third Party, but Offer Soft Support</h6>
+          <h6>Americans Favor Spending Cuts Over More Taxes to Cut Deficit</h6>
+        </div>
+      </div>
+
+      <div class="stat-wrapper">
+        <h1>Global Indicators</h1>
+        <h5>
+          Measuring progress on what matters most to workplaces and societies at
+          large.
+        </h5>
+
+        <div class="stats-grid">
+          <div class="stats-item">
+            <img src="471420f1-085d-4044-84d2-599f4eeba02a.png" alt="" />
+            <h6><span>INDICATOR</span></h6>
+            <h4>Employee Engagment</h4>
+          </div>
+          <div class="stats-item">
+            <img src="471420f1-085d-4044-84d2-599f4eeba02a.png" alt="" />
+            <h6><span>INDICATOR</span></h6>
+            <h4>Employee Engagment</h4>
+          </div>
+          <div class="stats-item">
+            <img src="471420f1-085d-4044-84d2-599f4eeba02a.png" alt="" />
+            <h6><span>INDICATOR</span></h6>
+            <h4>Employee Engagment</h4>
+          </div>
+          <div class="stats-item">
+            <img src="471420f1-085d-4044-84d2-599f4eeba02a.png" alt="" />
+            <h6><span>INDICATOR</span></h6>
+            <h4>Employee Engagment</h4>
+          </div>
+          <div class="stats-item">
+            <img src="471420f1-085d-4044-84d2-599f4eeba02a.png" alt="" />
+            <h6><span>INDICATOR</span></h6>
+            <h4>Employee Engagment</h4>
+          </div>
+          <div class="stats-item">
+            <img src="471420f1-085d-4044-84d2-599f4eeba02a.png" alt="" />
+            <h6><span>INDICATOR</span></h6>
+            <h4>Employee Engagment</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="zag-wrapper">
+        <div class="zag">
+          <h6><span>Featured Report</span></h6>
+          <h2>State of the World’s Emotional Health 2025</h2>
+          <h5>
+            Get insights on how daily emotions — from worry and stress to
+            enjoyment and respect — connect to peace, wellbeing and global
+            stability in Gallup’s inaugural global report.
+          </h5>
+          <button>READ THE REPORT</button>
+        </div>
+      </div>
+
+      <div class="zag2-wrapper">
+        <div class="lef">
+          <h2>Emotions Closely Linked to Fragile Peace</h2>
+          <h5>
+            The 2025 report finds that negative emotions remain elevated
+            worldwide <br />and rise sharply in less peaceful societies, while
+            positive emotions have proven <br />resilient.
+          </h5>
+        </div>
+
+        <div class="rig">
+          <img src="971cee84-0588-4bc5-960f-e7a0559a3326.webp" alt="" />
+          <div class="text2">
+            <h6><span>WORLD</span></h6>
+            <h5>Tracking the World's Emotional Health</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="more-wrapper">
+        <div class="more">
+          <h2>More Reports</h2>
+
+          <div class="kod-box">
+            <div class="kod">
+              <img src="8553f35f-4269-4311-9790-3650823bfca1.jpg" alt="" />
+              <h6><span>Report</span></h6>
+              <h4>State of the govetnment</h4>
+            </div>
+            <div class="kod2">
+              <img src="897377d4-a9ae-4511-aac9-cb4524128412.jpg" alt="" />
+              <h6><span>Report</span></h6>
+              <h4>State of the govetnment</h4>
+            </div>
+            <div class="kod3">
+              <img src="1f0a4948-364c-48ed-afa7-006ec8799f09.jpg" alt="" />
+              <h6><span>Report</span></h6>
+              <h4>State of the govetnment</h4>
+            </div>
+            <div class="kod4">
+              <img src="8553f35f-4269-4311-9790-3650823bfca1.jpg" alt="" />
+              <h6><span>Report</span></h6>
+              <h4>State of the govetnment</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
